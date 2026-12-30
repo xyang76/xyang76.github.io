@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Wed, 25 Feb 2026 21:37:07 -0600</lastBuildDate>
+			<lastBuildDate>Wed, 25 Nov 2026 21:37:07 -0600</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Lab Photo at the SC 26 Conference!</title>
+				<link>http://localhost:1313/posts/sc26/</link>
+				<pubDate>Wed, 25 Nov 2026 21:37:07 -0600</pubDate>
+				<guid>http://localhost:1313/posts/sc26/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/sc26.jpeg&#34; alt=&#34;My Photo&#34; class=&#34;img-responsive&#34;&gt; &lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Shipyard presentation at IPDPS 26&#39;</title>
+				<link>http://localhost:1313/posts/ipdps26/</link>
+				<pubDate>Sun, 28 Jun 2026 21:37:07 -0600</pubDate>
+				<guid>http://localhost:1313/posts/ipdps26/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/ipdps26.jpeg&#34; alt=&#34;My Photo&#34; class=&#34;img-responsive&#34;&gt; &lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Hello World! I’ve Finished Setting Up My Personal Website!</title>
 				<link>http://localhost:1313/posts/hello/</link>
